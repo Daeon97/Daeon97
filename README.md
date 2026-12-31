@@ -2,9 +2,9 @@
 
 I'm a senior mobile engineer based in Lagos, Nigeria. I build Flutter apps and the serverless backends behind them, and I take them all the way to the App Store and Google Play.
 
-**I'm currently open to senior mobile and Flutter roles in Europe and North America.** The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/).
+**I'm currently open to senior mobile and Flutter roles in Europe and North America.** The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) or by [email](mailto:engelmmanuel@gmail.com).
 
-[Portfolio](https://engels-immanuel.web.app/) · [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) · [Twitter](https://twitter.com/evil_onyxx_jr/)
+[Portfolio](https://engels-immanuel.web.app/) · [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) · [X](https://x.com/evil_onyxx_jr)
 
 ## 🔭 Currently building: Astro Trawl
 
@@ -12,7 +12,9 @@ I'm a senior mobile engineer based in Lagos, Nigeria. I build Flutter apps and t
 
 Astro Trawl is a daily space and asteroid watch app. Explore NASA's media archives, track near-Earth asteroids, get flyby alerts, and save your favourite discoveries.
 
-**[App Store](https://apps.apple.com/app/astro-trawl/id6764106880)** · **[Google Play](https://play.google.com/store/apps/details?id=com.engelsimmanuel.astro_trawl)**
+**[Visit the Astro Trawl website](https://astro-trawl-prod.web.app/)**
+
+<a href="https://apps.apple.com/app/astro-trawl/id6764106880"><img src="assets/badges/app-store.svg" alt="Download on the App Store" width="144" height="48"/></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=com.engelsimmanuel.astro_trawl"><img src="assets/badges/google-play.svg" alt="Get it on Google Play" width="162" height="48"/></a>
 
 - **App:** Flutter and BLoC, with a feature-first clean architecture
 - **Backend:** TypeScript on Cloud Functions for Firebase, with Firestore
