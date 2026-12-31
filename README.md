@@ -1,8 +1,8 @@
-# Hi, I'm Engels Immanuel 👋🏿
+# Hi, I am Engels Immanuel 👋🏿
 
 I am a Senior Mobile Engineer based in Lagos, Nigeria. I build Flutter apps and the serverless backends behind them, and I take them all the way to the App Store and Google Play.
 
-**I'm currently open to Senior Flutter Engineer roles in Europe and North America.** The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) or by [email](mailto:engelmmanuel@gmail.com).
+**I am currently open to Senior Flutter Engineer roles in Europe and North America.** The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) or by [email](mailto:engelmmanuel@gmail.com).
 
 [Portfolio](https://engels-immanuel.web.app/) · [LinkedIn](https://www.linkedin.com/in/engels-immanuel-9b807317a/) · [X](https://x.com/evil_onyxx_jr)
 
@@ -20,7 +20,7 @@ Astro Trawl is a daily space and asteroid watch app. Explore NASA's media archiv
 - **Backend:** TypeScript on Cloud Functions for Firebase, with Firestore
 - **Delivery:** GitHub Actions, Fastlane and Shorebird, with Sentry for monitoring
 
-The source is private, but I'm happy to talk about how it's built.
+The source is private, but I am happy to discuss how it is built.
 
 ## 🔥 Contributions to FlutterFire
 
